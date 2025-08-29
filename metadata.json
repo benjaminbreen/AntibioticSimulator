@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Gentamicin Dosage Simulator",
+  "description": "A web application that simulates and visualizes the concentration of Gentamicin in the bloodstream over time based on user-defined dosage parameters. Helps in understanding pharmacokinetic principles.",
+  "requestFramePermissions": []
+}
